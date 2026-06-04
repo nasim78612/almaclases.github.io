@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UP Board Study Hub - Free Study Material, Notes & Practical Resources</title>
+    <meta name="description" content="Comprehensive study portal for UP Board Class 9, 10, 11, and 12. Download free chapter-wise notes, PDF books, previous year question papers, and teacher resources.">
+    <meta name="keywords" content="UP Board, Class 10, Class 12, Physics Practical, Free Notes, NCERT Solutions, Question Bank">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="ticker-wrapper">
+        <span class="ticker-title">Latest Updates:</span>
+        <marquee class="ticker-content" behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();">
+            🔥 UP Board Exam Date Sheet 2027 Released! | 📚 New Syllabus NCERT Books uploaded for Session 2026-27 | 🔬 Class 12 Physics & Chemistry Practical External Evaluation Guidelines added.
+        </marquee>
+    </div>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo" onclick="app.navigate('home')">
+                <i class="fa-solid fa-graduation-cap"></i> UP Board <span>Study Hub</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#" class="nav-link active" data-page="home" onclick="app.navigate('home')">Home</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link">Classes <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#" onclick="app.navigate('class', {id: '9'})">Class 9th</a>
+                        <a href="#" onclick="app.navigate('class', {id: '10'})">Class 10th</a>
+                        <a href="#" onclick="app.navigate('class', {id: '11'})">Class 11th</a>
+                        <a href="#" onclick="app.navigate('class', {id: '12'})">Class 12th</a>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <a href="#" class="nav-link">Practicals <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#" onclick="app.navigate('resource', {type: 'practical', subject:'physics'})">Physics Practical</a>
+                        <a href="#" onclick="app.navigate('resource', {type: 'practical', subject:'chemistry'})">Chemistry Practical</a>
+                        <a href="#" onclick="app.navigate('resource', {type: 'practical', subject:'biology'})">Biology Practical</a>
+                    </div>
+                </div>
+                <a href="#" class="nav-link" onclick="app.navigate('teacher-resources')">Teacher Corner</a>
+                <a href="#" class="nav-link" onclick="app.navigate('about')">About</a>
+                <a href="#" class="nav-link" onclick="app.navigate('contact')">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button id="menuToggle" class="menu-btn" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container main-layout">
+        
+        <div id="breadcrumb" class="breadcrumb-container"></div>
+
+        <div class="layout-grid">
+            <main id="mainContent" class="content-area">
+                </main>
+
+            <aside class="sidebar">
+                <div class="adsense-placeholder">
+                    <span><i class="fa-solid fa-rectangle-ad"></i> Advertisement Slot (Responsive)</span>
+                </div>
+
+                <div class="sidebar-widget">
+                    <h3><i class="fa-solid fa-bolt"></i> Quick Links</h3>
+                    <ul class="quick-links-list">
+                        <li><a href="#" onclick="app.navigate('class', {id: '10'})"><i class="fa-solid fa-chevron-right"></i> Class 10 Board Materials</a></li>
+                        <li><a href="#" onclick="app.navigate('class', {id: '12'})"><i class="fa-solid fa-chevron-right"></i> Class 12 Board Materials</a></li>
+                        <li><a href="#" onclick="app.navigate('resource', {type: 'pyqp'})"><i class="fa-solid fa-chevron-right"></i> Previous Year Papers</a></li>
+                        <li><a href="#" onclick="app.navigate('teacher-resources')"><i class="fa-solid fa-chevron-right"></i> External Examiner Marksheets</a></li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-widget sticky-widget">
+                    <h3><i class="fa-solid fa-circle-info"></i> Notification Board</h3>
+                    <div class="notification-timeline">
+                        <div class="timeline-item">
+                            <span class="date">June 2026</span>
+                            <p>Compartment Exam schedule for high school and intermediate published.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="date">May 2026</span>
+                            <p>Scrutiny Form application submisson process link is now active.</p>
+                        </div>
+                    </div>
+                    <div class="adsense-placeholder" style="margin-top: 15px; height: 250px;">
+                        <span><i class="fa-solid fa-rectangle-ad"></i> Sticky Sidebar Ad Box</span>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>UP Board Study Hub</h3>
+                <p>An independent educational initiative providing high-quality digital learning resources, handwritten notes, and structural updates for UP Board candidates.</p>
+            </div>
+            <div>
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#" onclick="app.navigate('resource', {type: 'notes'})">Syllabus Revision Notes</a></li>
+                    <li><a href="#" onclick="app.navigate('resource', {type: 'question-bank'})">Model Question Banks</a></li>
+                    <li><a href="#" onclick="app.navigate('resource', {type: 'practical'})">Lab Manuals & Vivas</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Legal & Info</h4>
+                <ul>
+                    <li><a href="#" onclick="app.navigate('about')">About Us</a></li>
+                    <li><a href="#" onclick="app.navigate('contact')">Contact Support</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 UP Board Study Hub. Crafted for excellence. Dedicated to students of Uttar Pradesh.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
